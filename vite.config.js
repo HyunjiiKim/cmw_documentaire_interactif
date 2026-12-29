@@ -15,5 +15,6 @@ export default defineConfig({
       '@': '/src',
     },
   },
-  base: './',
+  // Absolute, so that /view/ch1 and the other chapters also find the files when opened directly or refreshed.
+  base: '/',
 });
